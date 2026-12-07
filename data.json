@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "race": { "name": "Ultra Marin — Grand Raid du Golfe", "distance_km": 175, "start": "2027-06-25T19:00:00+02:00" },
   "comeback": "2026-11-23",
   "injury": { "from": "2026-11-07", "to": "2026-11-23" },
@@ -23,6 +23,8 @@
     { "label": "Plus long", "time": "76 km", "pace": "Backyard, 11 boucles" }
   ],
   "activities": [
+    ["2026-12-05","ride",0.00,1090,0,""],
+    ["2026-12-03","foot",7.25,6913,0,"Entraînement"],
     ["2026-12-02","run",6.64,2377,71,""],
     ["2026-11-30","run",6.68,2390,68,""],
     ["2026-11-29","foot",10.06,9600,0,"Match"],
